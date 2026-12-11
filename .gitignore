@@ -17,3 +17,7 @@ __pycache__/
 .idea/
 .vscode/
 smoke
+
+# 站点首页数据是源文件，不属于本地运行数据
+!/site/data/
+!/site/data/**

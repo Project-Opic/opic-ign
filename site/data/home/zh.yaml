@@ -1,0 +1,41 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: 'OPIC 交付执行域 · 能力中心'
+  title_lines:
+    - words: [{ text: '把软件安全送到执行机，' }]
+    - words: [{ text: '命令面不出域。' }]
+  lead: '版本目录、镜像预推、执行机注册、通道证书、白名单任务与对账纠偏；上游只看到动作码与结论。'
+  actions:
+    - { label: '阅读文档', url: docs/, icon: fa-solid fa-book, style: primary }
+    - { label: '查看架构决策', url: design/, icon: fa-solid fa-code-branch, style: ghost }
+
+cards:
+  eyebrow: 工程资产
+  title: '点火中心文档与工程资产'
+  columns: 4
+  items:
+    - title: '文档'
+      desc: '定位、快速开始、架构、部署、运维、API 与 FAQ。'
+      icon: fa-solid fa-book-open
+      url: docs/
+    - title: '设计'
+      desc: 'ADR：交付门面、动作码白名单与执行位。'
+      icon: fa-solid fa-code-branch
+      url: design/
+    - title: '贡献'
+      desc: 'SDD 工作流与两层工作记忆规范。'
+      icon: fa-solid fa-people-group
+      url: contribute/
+    - title: '博客'
+      desc: '发布公告与工程动态。'
+      icon: fa-solid fa-pen-nib
+      url: blog/
+
+cta:
+  title: '从版本目录到执行任务，全程可审计。'
+  text: '执行机注册、通道证书绑定、任务受理、逐行脱敏日志与对账纠偏，交付门面单步开放。'
+  label: '快速开始'
+  url: docs/quickstart/
+  style: primary

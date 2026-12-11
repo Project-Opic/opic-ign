@@ -17,7 +17,7 @@ OPIC IGN（O-IGN）是交付执行域的能力中心：破坏性动作必须经�
 ## 当前状态（2026-12-11 更新）
 
 - ✅ 文档站上线（OINK 主题，GitHub Pages）：https://project-opic.github.io/opic-ign/
-- ✅ 浏览器回归 15/15 通过：`docs/test-reports/2026-12-11-site/report.md`
+- ✅ 浏览器回归 17/17 通过（含卡片点击与全站链接巡检）：`docs/test-reports/2026-12-11-site/report.md`
 - ✅ SDD 流程生效：SPEC 模板、active 队列、Session Log、AGENTS.md 索引
 - ✅ 8 个 goose 迁移、交付门面、LOCAL 执行机、白名单任务与对账纠偏可用
 

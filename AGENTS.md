@@ -48,3 +48,4 @@ OPIC IGN（O-IGN）是交付执行域的能力中心：破坏性动作必须经�
 | 日期 | 主题 | 记录 |
 |---|---|---|
 | 2026-12-11 | 文档站上线 + SDD 流程建立 | `docs/sessions/2026-12-11-docs-bootstrap.md` |
+| 2026-12-11 | 栏目卡片链接 404 排查与修复（OINK v1.7.0 尾斜杠根路径） | `docs/sessions/2026-12-11-card-links-fix.md` |
